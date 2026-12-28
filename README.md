@@ -1,8 +1,8 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Hazem Alghurbani, full-stack and mobile developer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Hazem Alghurbani, CTO at SoftCircle, full-stack and mobile developer"></picture>
 
 I design and build business systems for Arabic and English users: ERP, point of sale, HR and booking apps. I work across the whole product, from the Laravel API to the React interface and the Flutter app.
 
-I build at [SoftCircle](https://softcircle.net), a Kuwait-based company that builds custom business systems, websites and mobile apps.
+I am the CTO of [SoftCircle](https://softcircle.net), a Kuwait-based company that builds custom business systems, websites and mobile apps.
 
 ### Selected projects
 
