@@ -18,11 +18,3 @@ I build at [SoftCircle](https://softcircle.net), a Kuwait-based company that bui
 <a href="https://github.com/HGhurbani/HGhurbani"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-web-dark.svg"><img src="./assets/tools-web-light.svg" width="185" alt="Web: React, TypeScript, Tailwind CSS, Vite"></picture></a>
 <a href="https://github.com/HGhurbani/HGhurbani"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-mobile-dark.svg"><img src="./assets/tools-mobile-light.svg" width="185" alt="Mobile: Flutter, Dart, Firebase"></picture></a>
 <a href="https://github.com/HGhurbani/HGhurbani"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-desktop-dark.svg"><img src="./assets/tools-desktop-light.svg" width="185" alt="Desktop: PySide6, Tkinter"></picture></a>
-
-<div dir="rtl">
-
-### بالعربي
-
-أبني أنظمة أعمال تخدم المستخدم العربي من أول شاشة: محاسبة ومخزون ونقاط بيع وموارد بشرية وحجوزات، على الويب والجوال وسطح المكتب. للتواصل بخصوص مشروعك: [softcircle.net](https://softcircle.net).
-
-</div>
